@@ -1,6 +1,6 @@
 {
   "schema": "ror2-build-planner.items.v1",
-  "generatedFrom": "https://riskofrain2.fandom.com/wiki/Items",
+  "generatedFrom": "https://riskofrain2.wiki.gg/wiki/Items",
   "types": {
     "w": "Common",
     "g": "Uncommon",
@@ -11,7 +11,11 @@
     "o": "Equipment",
     "s": "Sybilline",
     "l": "Lunar Equip",
-    "e": "Elite Equip"
+    "e": "Elite Equip",
+    "m": "Meal",
+    "h": "Hallowed",
+    "x": "Hex",
+    "n": "Page"
   },
   "items": [
     {
@@ -84,7 +88,7 @@
       "dlc": "sots",
       "icon": "icons/chronic_expansion.webp",
       "stack_type": "Linear",
-      "desc": "Killing an enemy increase your damage by <yellow>3.5</yellow> <gray>(+1% per stack)</gray>, up to <blue>10</blue> <gray>(+5 per stack)</gray>, for <blue>7s</blue>. Dealing damage refreshes the timer."
+      "desc": "Killing an enemy increases your damage by <yellow>3.5%</yellow> <gray>(+1% per stack)</gray>, up to <blue>10</blue> <gray>(+5 per stack)</gray>, for <blue>7s</blue>. Dealing damage refreshes the timer."
     },
     {
       "id": "crowbar",
@@ -336,7 +340,7 @@
       "dlc": "sots",
       "icon": "icons/warped_echo.webp",
       "stack_type": "Linear",
-      "desc": "The next source of damage is <green>reduced</green> by <green>20%</green> and <green>spread</green> into <blue>3</blue> <gray>(+1 per stack)</gray> <blue>hits</blue>. All echoed damage is <blue>non-lethal</blue> except for the final hit. Recharges every <blue>15s</blue>."
+      "desc": "The next source of damage is <green>reduced</green> by <green>10%</green> and <green>spread</green> into <blue>3</blue> <gray>(+1 per stack)</gray> <blue>hits</blue>. All echoed damage is <blue>non-lethal</blue> except for the final hit. Recharges every <blue>15s</blue>."
     },
     {
       "id": "atg_missile_mk_1",
@@ -381,7 +385,7 @@
       "dlc": "sots",
       "icon": "icons/breaching_fin.webp",
       "stack_type": "Linear",
-      "desc": "Grounded enemies hit with any <blue>skill</blue> are <blue>launched</blue> and <blue>stunned</blue>. Enemies hit while airborne are <blue>launched</blue> again up to <blue>2 times</blue> <gray>(+1 per stack)</gray>. Launched enemies take increased damage by <yellow>10%</yellow> from all sources per launch. Recharges after <blue>15s</blue>."
+      "desc": "Grounded enemies hit with any <blue>skill</blue> are <blue>launched</blue> and <blue>stunned</blue>. Enemies hit while airborne are <blue>launched</blue> again up to <blue>2 times</blue> <gray>(+1 per stack)</gray>. Launched enemies take increased damage by <yellow>10%</yellow> from all sources per launch. Recharges after <blue>10s</blue>."
     },
     {
       "id": "chance_doll",
@@ -768,7 +772,7 @@
       "dlc": null,
       "icon": "icons/brainstalks.webp",
       "stack_type": "Linear",
-      "desc": "Upon killing an elite monster, <yellow>enter a frenzy</yellow> for <yellow>4s</yellow> <gray>(+4s per stack)</gray> where <blue>skills have 0.5s cooldowns</blue>."
+      "desc": "Upon killing an elite monster, <yellow>enter a frenzy</yellow> for <yellow>4s</yellow> <gray>(+4s per stack)</gray> where <blue>skills have no cooldowns</blue>."
     },
     {
       "id": "brilliant_behemoth",
@@ -894,7 +898,7 @@
       "dlc": null,
       "icon": "icons/n_kuhana_s_opinion.webp",
       "stack_type": "Linear",
-      "desc": "Store <green>100%</green> <gray>(+100% per stack)</gray> of healing as <green>Soul Energy</green>. After your <green>Soul Energy</green> reaches <green>10%</green> of your <green>maximum health</green>, <yellow>fire a skull</yellow> that deals <yellow>250%</yellow> of your <green>Soul Energy</green> as <yellow>damage</yellow>."
+      "desc": "Store <green>100%</green> <gray>(+100% per stack)</gray> of healing as <green>Soul Energy</green>. After your <green>Soul Energy</green> reaches <green>10%</green> of your <green>maximum health</green>, <yellow>fire a skull</yellow> that deals <yellow>250%</yellow> <gray>(+250% per stack)</gray> damage plus an amount equal to <yellow>250%</yellow> of your <green>Soul Energy</green>."
     },
     {
       "id": "networked_suffering",
@@ -903,7 +907,7 @@
       "dlc": "alloyedcollective",
       "icon": "icons/networked_suffering.webp",
       "stack_type": "Linear",
-      "desc": "Infect up to <blue>4</blue> <gray>(+2 per stack)</gray> enemies with a computer virus that duplicates <yellow>50% of all damage taken</yellow> and sends it to a global damage pool. Every 3 seconds, ALL infected enemies suffer <yellow>100% pooled damage</yellow>."
+      "desc": "Infect up to <blue>4</blue> <gray>(+2 per stack)</gray> enemies with a computer virus that duplicates <yellow>45% of all damage taken</yellow> and sends it to a global damage pool. Every 3 seconds, ALL infected enemies suffer <yellow>100% pooled damage</yellow>."
     },
     {
       "id": "orphaned_core",
@@ -939,7 +943,7 @@
       "dlc": null,
       "icon": "icons/resonance_disc.webp",
       "stack_type": "Linear",
-      "desc": "Killing <yellow>4</yellow> enemies in <blue>7 seconds</blue> charges the Resonance Disc. The disc launches itself toward a target for <yellow>300%</yellow> base damage <gray>(+300% per stack)</gray>, piercing all enemies it doesn't kill, and then explodes for <yellow>1000%</yellow> base damage <gray>(+1000% per stack)</gray>. Returns to the user, striking all enemies along the way for <yellow>300%</yellow> base damage <gray>(+300% per stack)</gray>."
+      "desc": "Killing <yellow>4</yellow> enemies in <blue>7 seconds</blue> charges the Resonance Disc. The disc launches itself toward a target for <yellow>300%</yellow> base damage <gray>(+300% per stack)</gray>, piercing all enemies it doesn't kill, and then explodes for <yellow>4000%</yellow> base damage <gray>(+4000% per stack)</gray>. Returns to the user, striking all enemies along the way for <yellow>300%</yellow> base damage <gray>(+300% per stack)</gray>."
     },
     {
       "id": "runic_lens",
@@ -975,7 +979,7 @@
       "dlc": "sots",
       "icon": "icons/sonorous_whispers.webp",
       "stack_type": "Linear",
-      "desc": "When a large monster is killed it will always drop an item. All elites have a <blue>4%</blue> chance of dropping an item <gray>(+1% per stack)</gray>."
+      "desc": "When a large monster is killed it will always drop an item. All elites have a <blue>5%</blue> chance of dropping an item <gray>(+1% per stack)</gray>."
     },
     {
       "id": "soulbound_catalyst",
@@ -993,7 +997,7 @@
       "dlc": "sotv",
       "icon": "icons/spare_drone_parts.webp",
       "stack_type": "Linear",
-      "desc": "Gain <yellow>Col. Droneman</yellow>. Drones gain <yellow>+50%</yellow> <gray>(+50% per stack)</gray> attack speed and cooldown reduction. Drones gain <yellow>10%</yellow> chance to fire a <yellow>missile</yellow> on hit, dealing <yellow>300%</yellow> TOTAL damage. Drones gain an <yellow>automatic chain gun</yellow> that deals <yellow>6x100%</yellow> damage, bouncing to <yellow>2</yellow> enemies."
+      "desc": "Gain <yellow>Col. Droneman</yellow>. Drones gain <yellow>+25%</yellow> <gray>(+25% per stack)</gray> attack speed and cooldown reduction. Drones gain <yellow>10%</yellow> chance to fire a <yellow>missile</yellow> on hit, dealing <yellow>150%</yellow> TOTAL damage. Drones gain an <yellow>automatic chain gun</yellow> that deals <yellow>6x50%</yellow> damage, bouncing to <yellow>2</yellow> enemies."
     },
     {
       "id": "substandard_duplicator",
@@ -1545,7 +1549,7 @@
       "dlc": null,
       "icon": "icons/eccentric_vase.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Create a <blue>quantum tunnel</blue> of up to <blue>1000m</blue> in length. Lasts 30 seconds."
     },
     {
@@ -1555,7 +1559,7 @@
       "dlc": "sotv",
       "icon": "icons/executive_card.webp",
       "stack_type": null,
-		  "cooldown": "0.1s",
+      "cooldown": "0.1s",
       "desc": "Whenever you make a gold purchase, get <blue>10%</blue> of the spent gold back. If the purchase is a <blue>multishop</blue> terminal, the other terminals will <blue>remain open</blue>."
     },
     {
@@ -1565,7 +1569,7 @@
       "dlc": null,
       "icon": "icons/foreign_fruit.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Instantly heal for <green>50% of your maximum health</green>."
     },
     {
@@ -1575,7 +1579,7 @@
       "dlc": null,
       "icon": "icons/forgive_me_please.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Throw a cursed doll out that <yellow>triggers</yellow> any <yellow>On-Kill</yellow> effects you have every <blue>1</blue> second for <blue>8</blue> seconds."
     },
     {
@@ -1585,7 +1589,7 @@
       "dlc": null,
       "icon": "icons/fuel_array.webp",
       "stack_type": null,
-		  "cooldown": "-",
+      "cooldown": "-",
       "desc": "Looks like it could power something. EXTREMELY unstable..."
     },
     {
@@ -1595,7 +1599,7 @@
       "dlc": null,
       "icon": "icons/gnarled_woodsprite.webp",
       "stack_type": null,
-		  "cooldown": "15s",
+      "cooldown": "15s",
       "desc": "Gain a Woodsprite follower that heals for <green>1.5% of your maximum health</green>/second. Can be sent to an ally to heal them for <green>10% of their maximum health</green>."
     },
     {
@@ -1605,7 +1609,7 @@
       "dlc": "sotv",
       "icon": "icons/goobo_jr.webp",
       "stack_type": null,
-		  "cooldown": "100s",
+      "cooldown": "100s",
       "desc": "Spawn a gummy clone that has <yellow>300% damage</yellow> and <green>300% health</green>. Expires in <blue>30</blue> seconds."
     },
     {
@@ -1615,7 +1619,7 @@
       "dlc": null,
       "icon": "icons/gorag_s_opus.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "All allies enter a <yellow>frenzy</yellow> for <blue>7</blue> seconds. Increases <blue>movement speed</blue> by <blue>50%</blue> and <yellow>attack speed</yellow> by <yellow>100%</yellow>."
     },
     {
@@ -1625,7 +1629,7 @@
       "dlc": null,
       "icon": "icons/jade_elephant.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Gain <yellow>500 armor</yellow> for <blue>5 seconds</blue>."
     },
     {
@@ -1635,8 +1639,8 @@
       "dlc": null,
       "icon": "icons/milky_chrysalis.webp",
       "stack_type": null,
-		  "cooldown": "60s",
-      "desc": "Sprout wings and <blue>fly for 15 seconds</blue>. Gain <blue>+20% movement speed</blue> for the duration."
+      "cooldown": "60s",
+      "desc": "Sprout wings and <blue>fly for 15 seconds</blue>. Gain <blue>+20% movement speed</blue> and <blue>boost forwards when jumping</blue> for the duration."
     },
     {
       "id": "molotov_6_pack",
@@ -1645,7 +1649,7 @@
       "dlc": "sotv",
       "icon": "icons/molotov_6_pack.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Throw <yellow>6</yellow> molotov cocktails that <yellow>ignites</yellow> enemies for <yellow>500% base damage</yellow>. Each molotov leaves a burning area for <yellow>200% damage per second</yellow>."
     },
     {
@@ -1655,7 +1659,7 @@
       "dlc": null,
       "icon": "icons/ocular_hud.webp",
       "stack_type": null,
-		  "cooldown": "60s",
+      "cooldown": "60s",
       "desc": "Gain <yellow>+100% Critical Strike Chance</yellow> for 8 seconds."
     },
     {
@@ -1665,7 +1669,7 @@
       "dlc": null,
       "icon": "icons/preon_accumulator.webp",
       "stack_type": null,
-		  "cooldown": "140s",
+      "cooldown": "140s",
       "desc": "Fires preon tendrils, zapping enemies within 35m for up to <yellow>600% damage</yellow>/second. On contact, detonate in an enormous 20m explosion for <yellow>4000% damage</yellow>."
     },
     {
@@ -1675,7 +1679,7 @@
       "dlc": null,
       "icon": "icons/primordial_cube.webp",
       "stack_type": null,
-		  "cooldown": "60s",
+      "cooldown": "60s",
       "desc": "Fire a black hole that <blue>draws enemies within 30m into its center</blue>. Lasts 10 seconds"
     },
     {
@@ -1685,7 +1689,7 @@
       "dlc": null,
       "icon": "icons/radar_scanner.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "<blue>Reveal</blue> all interactables within 500m for <blue>10 seconds</blue>."
     },
     {
@@ -1695,7 +1699,7 @@
       "dlc": null,
       "icon": "icons/recycler.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "<blue>Transform</blue> an Item or Equipment into a different one. <blue>Can only be converted into the same tier one time</blue>."
     },
     {
@@ -1705,7 +1709,7 @@
       "dlc": "sotv",
       "icon": "icons/remote_caffeinator.webp",
       "stack_type": null,
-		  "cooldown": "60s",
+      "cooldown": "60s",
       "desc": "Request an <yellow>Eclipse Zero Vending Machine</yellow> from the <yellow>UES Safe Travels</yellow>. Delivery guaranteed in <blue>5 seconds</blue>, dealing <yellow>2000% damage</yellow>. <green>Heal</green> up to 3 targets for <green>25% of their maximum health</green>."
     },
     {
@@ -1715,7 +1719,7 @@
       "dlc": null,
       "icon": "icons/royal_capacitor.webp",
       "stack_type": null,
-		  "cooldown": "20s",
+      "cooldown": "20s",
       "desc": "Call down a lightning strike on a targeted monster, dealing <yellow>3000% damage</yellow> and <yellow>stunning</yellow> nearby monsters."
     },
     {
@@ -1725,7 +1729,7 @@
       "dlc": null,
       "icon": "icons/sawmerang.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Throw <yellow>three large saw blades</yellow> that slice through enemies for <yellow>3x400%</yellow> damage. Also deals an additional <yellow>3x100% damage per second</yellow> while <yellow>bleeding</yellow> enemies. Can <yellow>strike</yellow> enemies again on the way back."
     },
     {
@@ -1735,8 +1739,8 @@
       "dlc": "sots",
       "icon": "icons/seed_of_life.webp",
       "stack_type": null,
-		  "cooldown": "60s",
-      "desc": "Revives the user when killed or dead allies on activation. Consumed on use."
+      "cooldown": "60s",
+      "desc": "<green>Revive</green> <blue>dead, friendly Survivors</blue> upon activation. <blue>Dying</blue> while holding this Equipment <green>returns only you to life</green>. <green>Reviving</green> gives <green>3s of invulnerability</green> and <blue>consumes</blue> the equipment."
     },
     {
       "id": "super_massive_leech",
@@ -1745,7 +1749,7 @@
       "dlc": null,
       "icon": "icons/super_massive_leech.webp",
       "stack_type": null,
-		  "cooldown": "60s",
+      "cooldown": "60s",
       "desc": "<green>Heal</green> for <green>20%</green> of the <yellow>damage</yellow> you deal. Lasts <green>8</green> seconds."
     },
     {
@@ -1755,7 +1759,7 @@
       "dlc": null,
       "icon": "icons/the_back_up.webp",
       "stack_type": null,
-		  "cooldown": "100s",
+      "cooldown": "100s",
       "desc": "Call <yellow>4 Strike Drones</yellow> to fight for you. Lasts 25 seconds."
     },
     {
@@ -1765,7 +1769,7 @@
       "dlc": null,
       "icon": "icons/the_crowdfunder.webp",
       "stack_type": null,
-		  "cooldown": "-",
+      "cooldown": "-",
       "desc": "Fires a continuous barrage that deals <yellow>100% damage</yellow> per bullet. Costs $1 per bullet. Cost increases over time."
     },
     {
@@ -1775,7 +1779,7 @@
       "dlc": "sotv",
       "icon": "icons/trophy_hunter_s_tricorn.webp",
       "stack_type": null,
-		  "cooldown": "60s",
+      "cooldown": "60s",
       "desc": "<yellow>Execute</yellow> any enemy capable of spawning a <yellow>unique reward</yellow>, and it will drop that <yellow>item</yellow>. Equipment is <blue>consumed</blue> on use."
     },
     {
@@ -1785,7 +1789,7 @@
       "dlc": null,
       "icon": "icons/volcanic_egg.webp",
       "stack_type": null,
-		  "cooldown": "30s",
+      "cooldown": "30s",
       "desc": "Turn into a <yellow>draconic fireball</yellow> for <yellow>5</yellow> seconds. Deal <yellow>500% damage</yellow> on impact. Detonates at the end for <yellow>800% damage</yellow>."
     },
     {
@@ -1795,7 +1799,7 @@
       "dlc": null,
       "icon": "icons/effigy_of_grief.webp",
       "stack_type": null,
-		  "cooldown": "15s",
+      "cooldown": "15s",
       "desc": "ALL characters within are <blue>slowed by 50%</blue> and have their <yellow>armor</yellow> reduced by 20. Can place up to <blue>5</blue>."
     },
     {
@@ -1805,7 +1809,7 @@
       "dlc": null,
       "icon": "icons/glowing_meteorite.webp",
       "stack_type": null,
-		  "cooldown": "140s",
+      "cooldown": "140s",
       "desc": "<yellow>Rain meteors</yellow> from the sky, damaging ALL characters for <yellow>600% damage</yellow> per blast. Lasts 20 seconds."
     },
     {
@@ -1815,7 +1819,7 @@
       "dlc": null,
       "icon": "icons/helfire_tincture.webp",
       "stack_type": null,
-		  "cooldown": "45s",
+      "cooldown": "45s",
       "desc": "Ignite ALL characters within 15m for 12s. Deal <yellow>5% of your maximum health</yellow>/second as burning as damage. The burn is <yellow>0.5x</yellow> stronger on yourself, <yellow>0.25x</yellow> stronger on allies, and <yellow>24x</yellow> stronger on enemies."
     },
     {
@@ -1825,8 +1829,8 @@
       "dlc": null,
       "icon": "icons/spinel_tonic.webp",
       "stack_type": null,
-		  "cooldown": "60s",
-      "desc":"Drink the Tonic, gaining a boost for 20 seconds. Increases <yellow>damage</yellow> by <yellow>+100%</yellow>. Increases <yellow>attack speed</yellow> by <yellow>+70%</yellow>. Increases <yellow>armor</yellow> by <yellow>+20</yellow>. Increases <green>maximum health</green> by <green>+50%</green>. Increases <green>passive health regeneration</green> by <green>+300%</green>. Increases <blue>movespeed</blue> by <blue>+30%</blue>.\nWhen the Tonic wears off, you have a <red>20%</red> chance to gain a <red>Tonic Affliction, reducing all of your stats</red> by <red>-5%</red> <gray>(-5% per stack)</gray>."
+      "cooldown": "60s",
+      "desc": "Drink the Tonic, gaining a boost for 20 seconds. Increases <yellow>damage</yellow> by <yellow>+100%</yellow>. Increases <yellow>attack speed</yellow> by <yellow>+70%</yellow>. Increases <yellow>armor</yellow> by <yellow>+20</yellow>. Increases <green>maximum health</green> by <green>+50%</green>. Increases <green>passive health regeneration</green> by <green>+300%</green>. Increases <blue>movespeed</blue> by <blue>+30%</blue>.\nWhen the Tonic wears off, you have a <red>20%</red> chance to gain a <red>Tonic Affliction, reducing all of your stats</red> by <red>-5%</red> <gray>(-5% per stack)</gray>."
     },
     {
       "id": "aurelionite_s_blessing",
@@ -1835,7 +1839,7 @@
       "dlc": "sots",
       "icon": "icons/aurelionite_s_blessing.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of radiance. <blue>Knock</blue> gold out from targets and occasionally attack them from the ground underneath them."
     },
     {
@@ -1845,7 +1849,7 @@
       "dlc": null,
       "icon": "icons/her_biting_embrace.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of ice. Leave an ice explosion on death, and apply an 80% <blue>slow</blue> on hit."
     },
     {
@@ -1855,7 +1859,7 @@
       "dlc": "sotv",
       "icon": "icons/his_reassurance.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of earth. <green>Heal</green> nearby non-mending allies. Produce a <green>healing core</green> on death, which detonates and heals all nearby allies."
     },
     {
@@ -1865,7 +1869,7 @@
       "dlc": "sots",
       "icon": "icons/his_spiteful_boon.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of spite. Grant <blue>+300 armor</blue> to nearby allies and charge a projectile when they are are damaged."
     },
     {
@@ -1875,7 +1879,7 @@
       "dlc": null,
       "icon": "icons/ifrit_s_distinction.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of fire. Leave a fire trail that hurts enemies, and apply a 50% total damage <red>burn</red> on hit."
     },
     {
@@ -1885,7 +1889,7 @@
       "dlc": null,
       "icon": "icons/n_kuhana_s_retort.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of corruption. Shoot occassional urchins and apply <red>healing disabled</red> on hit."
     },
     {
@@ -1895,7 +1899,7 @@
       "dlc": "alloyedcollective",
       "icon": "icons/of_one_mind.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of the Collective."
     },
     {
@@ -1905,7 +1909,7 @@
       "dlc": null,
       "icon": "icons/shared_design.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of perfection. <blue>Cripple</blue> on hit. Occasionally fire 5 bomb projectiles at enemies. Gain 35% increased <blue>movement speed</blue>, and gain 25% <red>max health</red>. All health will be replaced with <blue>shields.</blue>"
     },
     {
@@ -1915,7 +1919,7 @@
       "dlc": null,
       "icon": "icons/silence_between_two_strikes.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of lightning. Attacks explode after a delay. 50% of <red>health</red> is replaced by <blue>shield.</blue>"
     },
     {
@@ -1925,7 +1929,7 @@
       "dlc": null,
       "icon": "icons/spectral_circlet.webp",
       "stack_type": null,
-		  "cooldown": null,
+      "cooldown": null,
       "desc": "Become an aspect of incorporeality. <blue>Cloak</blue> nearby allies, and apply an 80% <blue>slow</blue> on hit."
     },
     {
@@ -2349,7 +2353,429 @@
       "stack_type": null,
       "cooldown": "-",
       "desc": "Become an aspect of the unknown."
+    },
+    {
+      "id": "sentry_key",
+      "name": "Sentry Key",
+      "type": "y",
+      "dlc": "alloyedcollective",
+      "icon": "icons/sentry_key.webp",
+      "stack_type": "None",
+      "desc": "Gain <blue>+15% move speed</blue>. Can be placed in a Sentry Terminal or used for decryption."
+    },
+    {
+      "id": "prison_matrix",
+      "name": "Prison Matrix",
+      "type": "y",
+      "dlc": "alloyedcollective",
+      "icon": "icons/prison_matrix.webp",
+      "stack_type": "None",
+      "desc": "Gain <blue>+50% armor</blue>. Can be placed in a Matrix Terminal."
+    },
+    {
+      "id": "encrypted_cerebellum",
+      "name": "Encrypted Cerebellum",
+      "type": "y",
+      "dlc": "alloyedcollective",
+      "icon": "icons/encrypted_cerebellum.webp",
+      "stack_type": "",
+      "desc": "Contains encrypted remnants of the Collective network. Needs to be decrypted before it can be returned."
+    },
+    {
+      "id": "exposed_cerebellum",
+      "name": "Exposed Cerebellum",
+      "type": "y",
+      "dlc": "alloyedcollective",
+      "icon": "icons/exposed_cerebellum.webp",
+      "stack_type": "",
+      "desc": "A swarming data nexus representing the Collective network. Can be given to a powerful entity."
+    },
+    {
+      "id": "quick_fix",
+      "name": "Quick Fix",
+      "type": "m",
+      "dlc": "alloyedcollective",
+      "icon": "icons/quick_fix.webp",
+      "stack_type": "Linear",
+      "desc": "Increases <green>bonus health and regeneration gains</green> by <green>50%</green> <gray>(+15% per stack)</gray>. Does not affect bonuses from leveling up."
+    },
+    {
+      "id": "seared_steak",
+      "name": "Seared Steak",
+      "type": "m",
+      "dlc": "alloyedcollective",
+      "icon": "icons/seared_steak.webp",
+      "stack_type": "Linear",
+      "desc": "Increases <green>maximum health</green> by <green>50</green> <gray>(+50 per stack)</gray>, plus an additional <green>5%</green> <gray>(+5% per stack)</gray> of your <green>max health</green>."
+    },
+    {
+      "id": "hearty_stew",
+      "name": "Hearty Stew",
+      "type": "m",
+      "dlc": "alloyedcollective",
+      "icon": "icons/hearty_stew.webp",
+      "stack_type": "Linear",
+      "desc": "Increases <green>regeneration</green> by <green>+2.5 HP/s</green> <gray>(+2.5 per stack)</gray>. At full health, your regeneration is added to your <yellow>base damage</yellow>."
+    },
+    {
+      "id": "ultimate_meal",
+      "name": "Ultimate Meal",
+      "type": "m",
+      "dlc": "alloyedcollective",
+      "icon": "icons/ultimate_meal.webp",
+      "stack_type": "Linear",
+      "desc": "At full health, all random effects are rolled <green>+2</green> <gray>(+2 per stack)</gray> extra times for a better outcome."
+    },
+    {
+      "id": "saut_ed_worms",
+      "name": "Sautéed Worms",
+      "type": "m",
+      "dlc": "alloyedcollective",
+      "icon": "icons/saut_ed_worms.webp",
+      "stack_type": "Linear",
+      "desc": "On hit, <blue>10% chance</blue> to summon a spectral wyrm that seeks out, damages and ignites enemies for <yellow>500%</yellow> <gray>(+500% per stack)</gray> TOTAL damage per second for <blue>10 seconds</blue>."
+    },
+    {
+      "id": "corpse_lily",
+      "name": "Corpse Lily",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/corpse_lily.webp",
+      "stack_type": "Linear",
+      "desc": "Release an <yellow>expanding cloud of noxious fumes</yellow> during the Teleporter event that periodically inflicts stacking <purple>Blight</purple> for up to <yellow>180%</yellow> <gray>(+60% per team's stack)</gray> damage per second, <blue>averaged</blue> among team members. The cloud <blue>expands as the event progresses</blue>, growing in size by <blue>1%</blue> <gray>(+0.15% per stack)</gray> per <blue>1%</blue> event charge."
+    },
+    {
+      "id": "infernal_mark",
+      "name": "Infernal Mark",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/infernal_mark.webp",
+      "stack_type": "Linear",
+      "desc": "After hitting an enemy with <blue>skills</blue> 10 times, <yellow>stun</yellow> and <yellow>soul-brand</yellow> that enemy for <blue>5s</blue> <gray>(+5s per stack)</gray>. Soul-branded enemies <blue>draw attention</blue> and <yellow>have friendly fire enabled</yellow>. Once soul-branding wears off, the target <blue>cannot be soul-branded again</blue> for 15 seconds."
+    },
+    {
+      "id": "nightmare_demon",
+      "name": "Nightmare Demon",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/nightmare_demon.webp",
+      "stack_type": "Linear",
+      "desc": "<yellow>20%</yellow> chance on hit to haunt an enemy with a <yellow>Nightmare Demon</yellow>. Damaging a haunted enemy charges the demon. Upon reaching a charge of <yellow>1600%</yellow> damage, hitting the demon with any <blue>skill</blue> causes it to <yellow>explode</yellow> for <yellow>600%</yellow> <gray>(+600% per stack)</gray> base damage and activate all your <yellow>On-kill</yellow> effects."
+    },
+    {
+      "id": "stained_scimitar",
+      "name": "Stained Scimitar",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/stained_scimitar.webp",
+      "stack_type": "Linear",
+      "desc": "Gain <green>1%</green> <gray>(+1% per stack)</gray> <green>lifesteal</green>. <green>Healing 10%</green> of your <green>maximum health</green> spawns an <yellow>orbiting ghost blade</yellow> for <blue>5s</blue>, up to a <yellow>maximum</yellow> of <yellow>6</yellow> <gray>(+6 per stack)</gray>. Each <yellow>blade</yellow> deals <yellow>100% damage</yellow> on impact, plus an additional <yellow>240%</yellow> as <yellow>bleed</yellow> damage. Activating your <blue>Secondary skill</blue> fires all <yellow>blades</yellow> forward."
+    },
+    {
+      "id": "totem_of_avarice",
+      "name": "Totem of Avarice",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/totem_of_avarice.webp",
+      "stack_type": "Linear",
+      "desc": "Hits that deal <yellow>more than 400% damage</yellow> also turn enemies within <blue>5m</blue> <gray>(+5m per stack)</gray> into <yellow>gold</yellow> for <blue>5s</blue>. Enemies turned into gold are <yellow>immobilized</yellow> and drop <blue>+50%</blue> <gray>(+50% per stack)</gray> more gold in the form of treasures. Recharges every <blue>10 seconds</blue>."
+    },
+    {
+      "id": "dream_crucible",
+      "name": "Dream Crucible",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/dream_crucible.webp",
+      "stack_type": "Special",
+      "desc": "When another item goes on cooldown or is consumed, <blue>10%</blue> <gray>(+10% per stack)</gray> chance for <green>this item to go on cooldown or be consumed instead</green>. Dream Crucible cannot restore itself. At the start of each stage, it regenerates."
+    },
+    {
+      "id": "earthbound_vessel",
+      "name": "Earthbound Vessel",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/earthbound_vessel.webp",
+      "stack_type": "Linear",
+      "desc": "Gain <blue>3</blue> <gray>(+2 per stack)</gray> extra <blue>jumps</blue> that recharge after being grounded for <blue>5 seconds</blue> <gray>(-25% per stack)</gray>. Each unused jump <green>increases armor</green> by <green>5</green>."
+    },
+    {
+      "id": "sanguine_chalice",
+      "name": "Sanguine Chalice",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/sanguine_chalice.webp",
+      "stack_type": "Linear",
+      "desc": "<yellow>10%</yellow> chance to <yellow>bleed</yellow> an enemy. Your <yellow>bleed</yellow> damage <green>heals you</green> for <green>0.5%</green> <gray>(+0.5% per stack)</gray> of your maximum health per tick."
+    },
+    {
+      "id": "ritual_helmet",
+      "name": "Ritual Helmet",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/ritual_helmet.webp",
+      "stack_type": "Reciprocal",
+      "desc": "Sprinting grants a <blue>charge</blue> for every <blue>10m</blue> <gray>(-10% per stack)</gray> traveled, up to a <blue>maximum of 10</blue> charges. Once <blue>fully charged</blue>, move <blue>10%</blue> faster and sprinting grants an additional <blue>5%</blue> move speed per second, conjuring a <yellow>phantasmal skull</yellow>. When the skull collides with an enemy, it consumes a charge and deals <yellow>300%</yellow> <gray>(+100% per stack)</gray> base damage, <yellow>scaling with movement speed</yellow>."
+    },
+    {
+      "id": "vengeful_spirit",
+      "name": "Vengeful Spirit",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/vengeful_spirit.webp",
+      "stack_type": "Linear",
+      "desc": "Gain <green>1</green> <gray>(+1 per stack)</gray> <green>protective spirit</green> that absorbs <green>50%</green> of all damage taken. If the spirit is killed, become <yellow>vengeful</yellow> for the rest of the stage, gaining <yellow>40%</yellow> increased <yellow>attack speed</yellow> and <blue>20%</blue> reduced <blue>skill cooldowns</blue> for <blue>15s</blue> <gray>(+15s per stack)</gray> whenever an ally is killed."
+    },
+    {
+      "id": "vile_censer",
+      "name": "Vile Censer",
+      "type": "h",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/vile_censer.webp",
+      "stack_type": "Linear",
+      "desc": "Gain a <yellow>10%</yellow> chance on hit to <yellow>stun</yellow>. Hitting a <yellow>stunned</yellow> target with a <blue>skill</blue> releases tendrils of black smoke, dealing <yellow>200%</yellow> <gray>(+100% per stack)</gray> base damage and <yellow>chaining to all other enemies</yellow> within <blue>14m</blue> <gray>(+4m per stack)</gray>. This effect can repeat."
+    },
+    {
+      "id": "hex_of_pain",
+      "name": "Hex of Pain",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_pain.webp",
+      "stack_type": "Hyperbolic",
+      "desc": "Reduces your <green>maximum health</green> by <red>30%</red> <gray>(+30% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_ossification",
+      "name": "Hex of Ossification",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_ossification.webp",
+      "stack_type": "Linear",
+      "desc": "Killing an enemy grants <green>100%</green> <gray>(+100% per stack)</gray> of their maximum health as <green>temporary barrier</green> to <red>all enemies</red> within <yellow>30m</yellow> <gray>(+15m per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_greed",
+      "name": "Hex of Greed",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_greed.webp",
+      "stack_type": "Linear",
+      "desc": "Every <blue>18 seconds</blue>, <red>share a copy</red> of <yellow>1</yellow> <gray>(+1 per stack)</gray> random item from your inventory with <blue>3 enemies</blue>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_loss",
+      "name": "Hex of Loss",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_loss.webp",
+      "stack_type": "Linear",
+      "desc": "Every <blue>30 seconds</blue>, <red>10%</red> <gray>(+10% per stack)</gray> of the items in your inventory become <red>disabled</red>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_acceleration",
+      "name": "Hex of Acceleration",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_acceleration.webp",
+      "stack_type": "Hyperbolic",
+      "desc": "All ground becomes <red>slippery, hindering movement</red>. Your acceleration is reduced by <red>40%</red> <gray>(+30% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_rain",
+      "name": "Hex of Rain",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_rain.webp",
+      "stack_type": "Special",
+      "desc": "Increases <red>Difficulty</red> by <red>25%</red> <gray>(+25% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_misfortune",
+      "name": "Hex of Misfortune",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_misfortune.webp",
+      "stack_type": "Special",
+      "desc": "Activating an interactable has a <blue>50%</blue> chance to give <red>1</red> <gray>(+1 per stack)</gray> <red>random debuff</red>. Shrines of Chance guarantee a <red>random debuff</red> on failure and none on success.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_blindness",
+      "name": "Hex of Blindness",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_blindness.webp",
+      "stack_type": "Exponential",
+      "desc": "Reduces your vision to <red>100m</red> <gray>(-50% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_leaping",
+      "name": "Hex of Leaping",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_leaping.webp",
+      "stack_type": "Linear",
+      "desc": "Jumping <red>reduces</red> your jump height by <red>25%</red>. Your jump height <blue>returns gradually</blue> over <blue>6s</blue> <gray>(+6 per stack)</gray>. Additionally, <red>reduces</red> the distance you can <red>fall</red> without taking <red>fall damage</red>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_patience",
+      "name": "Hex of Patience",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_patience.webp",
+      "stack_type": "Linear",
+      "desc": "Standing outside of the Teleporter's radius <red>harms you</red> by <red>1%</red> of your <red>maximum health</red>. Every <blue>10s</blue> spent outside of the Teleporter <red>multiplies</red> the damage by <red>12.5%</red> <gray>(+12.5% per stack)</gray>. This effect applies to your allies as well.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_strife",
+      "name": "Hex of Strife",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_strife.webp",
+      "stack_type": "Linear",
+      "desc": "The Teleporter receives <red>1</red> <gray>(+1 per stack)</gray> Shrine of the Mountain effects, <red>without the extra rewards</red>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_famine",
+      "name": "Hex of Famine",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_famine.webp",
+      "stack_type": "Hyperbolic",
+      "desc": "All <green>healing</green> is reduced by <red>40%</red> <gray>(+40% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_haunting",
+      "name": "Hex of Haunting",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_haunting.webp",
+      "stack_type": "Reciprocal",
+      "desc": "Summons <blue>2</blue> <gray>(+1 per stack)</gray> <red>Poltergeists</red> every <blue>30</blue> seconds <gray>(-25% per stack)</gray> that haunt an <blue>interactable</blue>. Haunted interactables float and get thrown towards you, dealing damage.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "hex_of_mimicry",
+      "name": "Hex of Mimicry",
+      "type": "x",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/hex_of_mimicry.webp",
+      "stack_type": "Reciprocal",
+      "desc": "Summons a <red>Mimic</red> every <blue>30</blue> seconds <gray>(-10% per stack)</gray>. The Mimic gains a <blue>0%</blue> increase to <blue>ALL stats</blue> <gray>(+10% per stack)</gray>.\\n\\nCan be cleansed at a Hallowed Shrine to reveal a <green>Hallowed</green> item."
+    },
+    {
+      "id": "mycelium_cap",
+      "name": "Mycelium Cap",
+      "type": "y",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/mycelium_cap.webp",
+      "stack_type": "Linear",
+      "desc": "<blue>Nullifies fall damage</blue>. Hitting the ground at a <blue>great enough speed</blue> creates <yellow>3</yellow> damaging spore clouds on impact that deal <yellow>1000%</yellow> <gray>(+200% per stack)</gray> damage each over <blue>10s</blue>."
+    },
+    {
+      "id": "whispering_fragment",
+      "name": "Whispering Fragment",
+      "type": "y",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/whispering_fragment.webp",
+      "stack_type": "Linear",
+      "desc": "Every <yellow>5</yellow> kills, gain a temporary <yellow>orbiting spirit</yellow> that attacks with you up to <blue>3</blue> <gray>(+1 per stack)</gray> times, firing a projectile that <yellow>explodes</yellow> in an <yellow>8m</yellow> radius for <yellow>360%</yellow> base damage."
+    },
+    {
+      "id": "peace_flower",
+      "name": "Peace Flower",
+      "type": "y",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/peace_flower.webp",
+      "stack_type": "None",
+      "desc": "During The Wake, these flowers can be picked up and used to heal Soul Conduits, restoring <green>33% of their maximum health</green> and damaging nearby foes within <yellow>50m</yellow> for <yellow>2000% damage</yellow>."
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/clarity.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Clarity within the N'tormat. Refreshes your skill and equipment cooldowns on use, and grants a <blue>75% reduction</blue> for <blue>10 seconds</blue>."
+    },
+    {
+      "id": "dark_alchemy",
+      "name": "Dark Alchemy",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/dark_alchemy.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Dark Alchemy within the N'tormat. <red>Downgrades</red> a targeted item to a lesser tier, while also dropping an extra copy."
+    },
+    {
+      "id": "reincarnation",
+      "name": "Reincarnation",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/reincarnation.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Reincarnation within the N'tormat. <red>Kills you</red>. If brought to the right location, allows you to travel to other locations."
+    },
+    {
+      "id": "fanatic_summons",
+      "name": "Fanatic Summons",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/fanatic_summons.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Fanatic Summons within the N'tormat. Summons 10 <blue>Lynx Pups</blue>, who rapidly bite foes for <yellow>100% damage</yellow>."
+    },
+    {
+      "id": "purify",
+      "name": "Purify",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/purify.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Purify within the N'tormat. Cut the <red>max health</red> of nearby enemies by <yellow>50%</yellow>. Bosses and strong enemies <red>resist this effect</red>."
+    },
+    {
+      "id": "shadow_cloak",
+      "name": "Shadow Cloak",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/shadow_cloak.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Shadow Cloak within the N'tormat. Cloak yourself and your allies in shadow for 30 seconds, becoming <blue>invisible</blue>, gaining <blue>40% movement speed</blue>, and <blue>100 armor</blue>."
+    },
+    {
+      "id": "warp_gate",
+      "name": "Warp Gate",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/warp_gate.webp",
+      "stack_type": "",
+      "desc": "Unlocks the ritual Warp Gate within the N'tormat. Conjures a <blue>Warp Gate</blue> that can be used to <yellow>explosively teleport</yellow> to anywhere you can see. On arrival, spatial backlash damages enemies for <yellow>150% to 15000%</yellow> based on distance traveled. Applies <blue>Freeze</blue> to enemies you hit. <blue>Limited to 4 uses per stage.</blue>"
+    },
+    {
+      "id": "shredded_page",
+      "name": "Shredded Page",
+      "type": "n",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/shredded_page.webp",
+      "stack_type": "",
+      "desc": "Does nothing. What did you think would happen?"
+    },
+    {
+      "id": "totem_of_sacrifice",
+      "name": "Totem of Sacrifice",
+      "type": "l",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/totem_of_sacrifice.webp",
+      "stack_type": "",
+      "desc": "Spawn a temporary <yellow>Altar of Sacrifice</yellow>. Nearby allies receive <red>friendly fire</red>. After <yellow>60s</yellow>, it distributes rewards that scale based on the number and strength of <yellow>enemies and allies killed</yellow> within its radius. Equipment is <blue>consumed</blue> on use."
+    },
+    {
+      "id": "n_kuhana_s_rebirth",
+      "name": "N'kuhana's Rebirth",
+      "type": "e",
+      "dlc": "hallowedconcepts",
+      "icon": "icons/n_kuhana_s_rebirth.webp",
+      "stack_type": "",
+      "desc": "Become an Aspect of Death."
     }
-
   ]
 }

@@ -17,6 +17,10 @@
   --c-syb: #ffdcba;
   --c-lunareqp: #4836eb;
   --c-equip: #ffa646;
+  --c-meal: #ff9fb2;
+  --c-hallowed: #7dffc4;
+  --c-hex: #c0456a;
+  --c-page: #d9c79a;
 
   --radius: 6px;
   --shadow: 0 18px 55px rgba(0,0,0,.55);
@@ -317,6 +321,10 @@ body{
 .stack.equipment .panel{ border-color: rgba(255,166,70,.25); }
 .stack.lunarequipment .panel{ border-color: rgba(63,208,255,.20); }
 .stack.elite .panel{ border-color: rgba(255,166,70,.20); }
+.stack.meal .panel{ border-color: rgba(255,159,178,.28); }
+.stack.hallowed .panel{ border-color: rgba(125,255,196,.28); }
+.stack.hex .panel{ border-color: rgba(192,69,106,.40); }
+.stack.page .panel{ border-color: rgba(217,199,154,.28); }
 
 .stack.common .panel .col-head{ color: var(--c-common); }
 .stack.uncommon .panel .col-head{ color: var(--c-uncommon); }
@@ -328,6 +336,10 @@ body{
 .stack.equipment .panel .col-head{ color: var(--c-equip); }
 .stack.lunarequipment .panel .col-head{ color: var(--c-lunareqp); }
 .stack.elite .panel .col-head{ color: var(--c-equip); }
+.stack.meal .panel .col-head{ color: var(--c-meal); }
+.stack.hallowed .panel .col-head{ color: var(--c-hallowed); }
+.stack.hex .panel .col-head{ color: var(--c-hex); }
+.stack.page .panel .col-head{ color: var(--c-page); }
 
 /* Modal */
 dialog::backdrop{ background: rgba(0,0,0,.65); }
@@ -471,4 +483,5 @@ textarea{
 .source-badge[data-source="sotv"]{ border-color: rgba(120,255,120,.35); }
 .source-badge[data-source="sots"]{ border-color: rgba(120,180,255,.35); }
 .source-badge[data-source="alloyedcollective"]{ border-color: rgba(255,200,120,.35); }
+.source-badge[data-source="hallowedconcepts"]{ border-color: rgba(125,255,196,.45); }
 .source-badge[data-source="starstorm2"]{ border-color: rgba(255,192,203,.45); }

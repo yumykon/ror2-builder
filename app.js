@@ -5,7 +5,7 @@ const $ = (q, el=document) => el.querySelector(q);
 const STORAGE_KEY = "ror2bp:saved_builds:v2";
 const CURRENT_KEY = "ror2bp:current_build:v2";
 
-const TYPE_ORDER = ["w","g","r","y","b","p","o","s","l","e"]; // matches items.json types
+const TYPE_ORDER = ["w","g","r","y","b","p","m","h","x","n","o","s","l","e"]; // matches items.json types
 
 const state = {
   types: {}, // code -> label
@@ -14,7 +14,7 @@ const state = {
   filters: {
     search: "",
     types: new Set(),
-    dlc: { sotv: true, sots: true, alloyedcollective: true },
+    dlc: { sotv: true, sots: true, alloyedcollective: true, hallowedconcepts: true },
     mods: { starstorm2: false }
   },
   build: {
@@ -52,7 +52,7 @@ async function loadItemsFile(lang, { resetTypeDefaults = false } = {}){
 
   // Só no primeiro carregamento: definir defaults (mantém o comportamento atual do seu init)
   if (resetTypeDefaults){
-    state.filters.types = new Set(Object.keys(state.types).filter(t => t !== "l" && t !== "e"));
+    state.filters.types = new Set(Object.keys(state.types).filter(t => !["l","e","s","m","x","n"].includes(t)));
   }
 
   renderTypeFilters();
@@ -78,6 +78,7 @@ function sourceLabel(key){
   if(k === "sotv") return "S";
   if(k === "sots") return "S2";
   if(k === "alloyedcollective") return "AC";
+  if(k === "hallowedconcepts") return "HC";
   if(k === "starstorm2") return "SS";
   return k.slice(0,2).toUpperCase();
 }
@@ -88,6 +89,7 @@ function sourceIconPath(key){
   //   ./assets/sources/sots.png
   //   ./assets/sources/alloyedcollective.png
   //   ./assets/sources/starstorm2.png
+  //   ./assets/sources/hallowedconcepts.png
   return `./assets/sources/${String(key).toLowerCase()}.png`;
 }
 
@@ -144,6 +146,10 @@ function typeClass(code){
     case "o": return "equipment";
     case "l": return "lunarequipment";
     case "e": return "elite";
+    case "m": return "meal";
+    case "h": return "hallowed";
+    case "x": return "hex";
+    case "n": return "page";
     default: return "common";
   }
 }
@@ -637,6 +643,7 @@ function wireUI(){
   $("#dlc_sotv").addEventListener("change", (e) => { state.filters.dlc.sotv = e.target.checked; renderAll(); });
   $("#dlc_sots").addEventListener("change", (e) => { state.filters.dlc.sots = e.target.checked; renderAll(); });
   $("#dlc_alloyedcollective").addEventListener("change", (e) => { state.filters.dlc.alloyedcollective = e.target.checked; renderAll(); });
+  $("#dlc_hallowedconcepts").addEventListener("change", (e) => { state.filters.dlc.hallowedconcepts = e.target.checked; renderAll(); });
 
   const modStarstorm2 = $("#mod_starstorm2");
   if(modStarstorm2){
@@ -877,7 +884,7 @@ async function init(){
     v.sort((a,b) => a.name.localeCompare(b.name));
   }
 
-  state.filters.types = new Set(Object.keys(state.types).filter(t => t !== "l" && t !== "e" && t !== "s"));
+  state.filters.types = new Set(Object.keys(state.types).filter(t => !["l","e","s","m","x","n"].includes(t)));
   renderTypeFilters();
 
   loadCurrent();
